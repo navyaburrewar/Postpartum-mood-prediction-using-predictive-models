@@ -81,7 +81,7 @@ with col3:
 
 st.markdown('</div>', unsafe_allow_html=True)
 
-# ---------- PREDICTION ----------
+# ---------- PREDICTION ------
 if st.button("Predict Risk"):
     input_data = np.array([[age, stress, support, hormones, sleep, activity]])
     pred = model.predict(input_data)[0]
